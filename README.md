@@ -6,7 +6,7 @@
 [![Package checks](https://github.com/cslkkl/dsh-web-annotator/actions/workflows/ci.yml/badge.svg)](https://github.com/cslkkl/dsh-web-annotator/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-24.15.0-informational.svg)](.node-version)
-[![Harness](https://img.shields.io/badge/harness-0.2.1--alpha.2-informational.svg)](docs/browser-integration.md)
+[![Harness](https://img.shields.io/badge/harness-0.2.2--rc.3-informational.svg)](docs/browser-integration.md)
 
 **简体中文** · [English](README_en.md)
 
