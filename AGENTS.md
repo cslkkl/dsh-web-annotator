@@ -107,8 +107,7 @@ npm run release:assets     # 汇总发布产物与 Release 正文（需先 npm p
       这是“用户能正常安装”的前置；在此之前安装说明必须写明会替换三行。
 - [ ] **原生 Desktop 与真实模型的重新验收**：本轮只验到 Web composition；
       Electron 截图边界由测试替代。记录为未验证，不要据此声称支持。
-- [ ] **发布稳定版前的兼容矩阵**：明确支持的 Harness / 浏览器 / 页面组合，
-      再决定是否扩大范围。
+- [ ] **发布稳定版前的兼容矩阵**：草稿见 [docs/compatibility.md](docs/compatibility.md)，待维护者确认后才能扩大范围。
 
 ## 活跃坑
 
