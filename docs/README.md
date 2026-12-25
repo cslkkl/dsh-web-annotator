@@ -7,6 +7,7 @@
 | [architecture.md](architecture.md)               | 不变的设计决策、契约、失败模式、分层与编号防错清单 | 契约、边界或门禁变化时       |
 | [browser-integration.md](browser-integration.md) | 宿主补丁是什么、怎么应用、怎么构建与打包           | 补丁、提供方或打包流程变化时 |
 | [verification.md](verification.md)               | 验到了什么程度、哪些**没有**验证                   | 每次真实验收之后             |
+| [compatibility.md](compatibility.md)             | 当前已验 / 未验的 Harness · 浏览器 · 页面组合      | 每次真实验收后或扩大范围前   |
 | [distribution.md](distribution.md)               | 安装方式、各市场收录规则、发布顺序                 | 分发渠道或版本状态变化时     |
 | [publishing.md](publishing.md)                   | CI 跑什么、门禁怎么分工、`.github/` 的规矩         | workflow 或门禁串联变化时    |
 | [roadmap.md](roadmap.md)                         | 维护优先级与未立项方向                             | 优先级变化时                 |
