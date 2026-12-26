@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/icon.png" alt="dsh-web-annotator" width="88" height="88">
+</p>
+
 # DSH Web Annotator · 网页批注与提问
 
 在 DeepSeek Harness **原有的 Browser 标签页**里点选或框选网页，就地写评论、向当前 Agent 提问，
@@ -9,6 +13,10 @@
 [![Harness](https://img.shields.io/badge/harness-0.2.2--rc.3-informational.svg)](docs/browser-integration.md)
 
 **简体中文** · [English](README_en.md)
+
+<p align="center">
+  <img src="docs/brand/hero.webp" alt="DSH Web Annotator — 在网页上就地批注与提问（意象插画）" width="100%">
+</p>
 
 ![在 Harness Browser 中框选页面并就地评论](docs/images/annotation-browser.png)
 

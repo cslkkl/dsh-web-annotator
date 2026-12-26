@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/icon.png" alt="dsh-web-annotator" width="88" height="88">
+</p>
+
 # DSH Web Annotator · Annotate a page and ask the agent about it
 
 Click or drag inside the Browser tab Harness already has, then comment or ask the current agent in place.
@@ -8,6 +12,10 @@ Click or drag inside the Browser tab Harness already has, then comment or ask th
 [![Harness](https://img.shields.io/badge/harness-0.2.1--alpha.2-informational.svg)](docs/browser-integration.md)
 
 **English** · [简体中文](README.md)
+
+<p align="center">
+  <img src="docs/brand/hero.webp" alt="DSH Web Annotator — annotate a page and ask the agent about it (concept art)" width="100%">
+</p>
 
 > The maintainer documentation is written in Chinese. This file mirrors [README.md](README.md) item by
 > item; every document it links to is Chinese-only.
