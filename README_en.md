@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/icon.png" alt="dsh-web-annotator — 网页卡片、芥末黄高亮与珊瑚橙对话气泡" width="96" height="96">
+</p>
+
 # DSH Web Annotator · Annotate a page and ask the agent about it
 
 Click or drag inside the Browser tab Harness already has, then comment or ask the current agent in place.

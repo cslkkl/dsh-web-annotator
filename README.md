@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/icon.png" alt="dsh-web-annotator — 网页卡片、芥末黄高亮与珊瑚橙对话气泡" width="96" height="96">
+</p>
+
 # DSH Web Annotator · 网页批注与提问
 
 在 DeepSeek Harness **原有的 Browser 标签页**里点选或框选网页，就地写评论、向当前 Agent 提问，
